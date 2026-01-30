@@ -4,7 +4,9 @@ import Table from "react-bootstrap/Table";
 import Dropdown from "react-bootstrap/Dropdown";
 import DatePicker from "react-datepicker";
 import "react-datepicker/dist/react-datepicker.css";
-import { BsSearch } from "react-icons/bs";
+import DateRangePicker from "../components/DateRangePicker";
+
+// import { BsSearch } from "react-icons/bs";
 
 import { Tablesearch } from "../components/Tablesearch";
 import { Pagination } from "../components/Pagination";
@@ -217,32 +219,12 @@ export default function Dashboard() {
           {/* FILTER BAR */}
           <div className="d-flex justify-content-end align-items-center mb-4">
             <span className="me-2">Filter</span>
-            <DatePicker
-              selected={startDate}
-              onChange={(date) => setStartDate(date)}
-              selectsStart
+            <DateRangePicker
               startDate={startDate}
               endDate={endDate}
-              placeholderText="Start Date"
-              dateFormat="dd/MM/yyyy"
-              isClearable
-              className="me-2"
-              popperPlacement="bottom-start"
+              setStartDate={setStartDate}
+              setEndDate={setEndDate}
             />
-            <span className="px-3">-</span>
-            <DatePicker
-              selected={endDate}
-              onChange={(date) => setEndDate(date)}
-              selectsEnd
-              startDate={startDate}
-              endDate={endDate}
-              minDate={startDate}
-              placeholderText="End Date"
-              dateFormat="dd/MM/yyyy"
-              isClearable
-              className="me-2"
-            />
-
             <button className="btn-border ms-3">
               <img src={calendericon} alt="" className="me-2" />
               Export Excel
@@ -337,7 +319,7 @@ export default function Dashboard() {
       {/* TABLE */}
       <div className="card my-card  border-0 shadow-sm">
         <div className="card-body ">
-          <Table  className="border-top-0">
+          <Table className="border-top-0">
             <thead className="border-top-0">
               <tr>
                 <th>#</th>
@@ -357,7 +339,7 @@ export default function Dashboard() {
                     <td>{item.id}</td>
                     <td>{item.name}</td>
                     <td>{item.service}</td>
-                    <td>{item.saleType}</td>                    
+                    <td>{item.saleType}</td>
                     <td>{item.staff}</td>
                     <td>{item.delivery}</td>
                     <td>
@@ -383,7 +365,7 @@ export default function Dashboard() {
                 ))
               ) : (
                 <tr>
-                  <td colSpan="6" className="text-center">
+                  <td colSpan="8" className="text-center">
                     No records found
                   </td>
                 </tr>

@@ -15,7 +15,7 @@ export default function Addclient() {
                                         <h4>Add Clients</h4>
                                         <nav aria-label="breadcrumb">
                                             <ol className="breadcrumb">
-                                                <li className="breadcrumb-item"><a href="#">Masters</a></li>
+                                                <li className="breadcrumb-item"><Link to="/">Masters</Link></li>
                                                 <li className="breadcrumb-item active" aria-current="page">Clients</li>
                                             </ol>
                                         </nav>

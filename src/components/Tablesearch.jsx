@@ -6,7 +6,7 @@ export function Tablesearch({ value, onChange, placeholder = "Search" }) {
     <div className="position-relative">
       <input
         type="text"
-        className="form-control"
+        className="form-control search"
         placeholder={placeholder}
         value={value}
         onChange={(e) => onChange(e.target.value)}

@@ -1,7 +1,7 @@
 import React from 'react'
 import { Link } from "react-router-dom";
 
-import logo from '../img/logo.svg'
+import logo from '../img/logoipsum-325.svg'
 import clientIcon from '../img/nav-icons1.svg'
 import settingIcon from '../img/settings.svg'
 import salesIcon from '../img/nav-icons2.svg'
@@ -17,18 +17,18 @@ export default function Header() {
                     <div className="collapse navbar-collapse d-flex justify-content-end" id="navbarSupportedContent">
                         <ul className="navbar-nav mb-2 mb-lg-0">
                             <li className="nav-item">
-                                <Link className=""  to="/setting">
+                                <Link className=""  to="/profile">
                                     <img src={settingIcon} alt="Setting Icon" />
                                 </Link>
                             </li>
                             <li className="nav-item">
-                                <Link className=" btn " to="/add-client">
+                                <Link className=" btn " to="/client-master/add">
                                     <img src={clientIcon} alt="Client Icon" />
                                         Add Client
                                 </Link>
                             </li>
                             <li className="nav-item">
-                                <Link to="/add-sales" className="btn ">
+                                <Link to="/service-sales/add" className="btn ">
                                     <img src={salesIcon} alt="" />
                                         Add Sales
                                 </Link>
@@ -41,7 +41,7 @@ export default function Header() {
                             </li>
                         </ul>
                         <div className="spacer"></div>
-                        <Link className="d-flex justify-content-center align-items-center text-white" >
+                        <Link className="d-flex justify-content-center align-items-center text-white"  to="/profile">
                             <img src={userImg} alt="User Image" className="h-fit-content rounded-circle" style={{width:'44px'}} />
                                 <div className="lh-sm ps-3">
                                     <p className="mb-0 text-black fw-bold">Jane Doe</p>
