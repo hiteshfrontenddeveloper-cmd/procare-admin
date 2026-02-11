@@ -51,7 +51,8 @@ function Layout({ children }) {
       <Container fluid>
         <Row>
           <Col md={2} className="left-menu">
-            <Leftsidebar />
+            <Leftsidebar /> 
+            
           </Col>
 
           <Col md={10} className="right-content bg-body-tertiary p-5">
